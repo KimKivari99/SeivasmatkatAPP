@@ -1,0 +1,115 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Sivu-1" id="tjVcJHZV4CIywWQ-aOxZ">
+    <mxGraphModel dx="2702" dy="1239" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="nTvpGyWAQ4IuyBHzeLEb-3" edge="1" parent="1" source="nTvpGyWAQ4IuyBHzeLEb-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="nTvpGyWAQ4IuyBHzeLEb-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nTvpGyWAQ4IuyBHzeLEb-1" parent="1" style="strokeWidth=1;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;strokeColor=#8BCB9F;fontSize=13;fontColor=#1B1F24;fillColor=#E7F6EC;" value="START" vertex="1">
+          <mxGeometry height="60" width="200" x="310" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="nTvpGyWAQ4IuyBHzeLEb-5" edge="1" parent="1" source="nTvpGyWAQ4IuyBHzeLEb-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="nTvpGyWAQ4IuyBHzeLEb-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nTvpGyWAQ4IuyBHzeLEb-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Print: Tervetuloa Seiväsmatkat sovellukseen!&amp;nbsp;" vertex="1">
+          <mxGeometry height="60" width="120" x="350" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="nTvpGyWAQ4IuyBHzeLEb-8" edge="1" parent="1" source="nTvpGyWAQ4IuyBHzeLEb-4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="nTvpGyWAQ4IuyBHzeLEb-7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nTvpGyWAQ4IuyBHzeLEb-4" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Print: Vastaa seuraaviin kysymyksiin, niin suosittelemme sinulle sopivaa lomakohdetta" vertex="1">
+          <mxGeometry height="120" width="120" x="350" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="nTvpGyWAQ4IuyBHzeLEb-12" edge="1" parent="1" source="nTvpGyWAQ4IuyBHzeLEb-7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="nTvpGyWAQ4IuyBHzeLEb-11" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nTvpGyWAQ4IuyBHzeLEb-7" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Int, Input: Toivomasi lämpötila kohteessa?" vertex="1">
+          <mxGeometry height="60" width="120" x="350" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="nTvpGyWAQ4IuyBHzeLEb-33" edge="1" parent="1" source="nTvpGyWAQ4IuyBHzeLEb-11" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="nTvpGyWAQ4IuyBHzeLEb-32" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nTvpGyWAQ4IuyBHzeLEb-11" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="10-20 *C" vertex="1">
+          <mxGeometry height="60" width="120" x="350" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="nTvpGyWAQ4IuyBHzeLEb-13" edge="1" parent="1" source="nTvpGyWAQ4IuyBHzeLEb-7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry relative="1" x="0.1429" as="geometry">
+            <mxPoint x="420" y="690" as="sourcePoint" />
+            <mxPoint x="560" y="800" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nTvpGyWAQ4IuyBHzeLEb-18" edge="1" parent="1" source="nTvpGyWAQ4IuyBHzeLEb-14" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="nTvpGyWAQ4IuyBHzeLEb-17" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nTvpGyWAQ4IuyBHzeLEb-14" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&amp;gt;21 *C" vertex="1">
+          <mxGeometry height="60" width="120" x="500" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="nTvpGyWAQ4IuyBHzeLEb-15" edge="1" parent="1" source="nTvpGyWAQ4IuyBHzeLEb-7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="nTvpGyWAQ4IuyBHzeLEb-16" value="">
+          <mxGeometry relative="1" x="0.1429" as="geometry">
+            <mxPoint x="280" y="760" as="sourcePoint" />
+            <mxPoint x="430" y="880" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nTvpGyWAQ4IuyBHzeLEb-27" edge="1" parent="1" source="nTvpGyWAQ4IuyBHzeLEb-16" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="nTvpGyWAQ4IuyBHzeLEb-26" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nTvpGyWAQ4IuyBHzeLEb-16" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&amp;nbsp;&amp;lt;9 *C" vertex="1">
+          <mxGeometry height="60" width="120" x="190" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="nTvpGyWAQ4IuyBHzeLEb-22" edge="1" parent="1" source="nTvpGyWAQ4IuyBHzeLEb-17" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="nTvpGyWAQ4IuyBHzeLEb-21" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nTvpGyWAQ4IuyBHzeLEb-25" edge="1" parent="1" source="nTvpGyWAQ4IuyBHzeLEb-17" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="nTvpGyWAQ4IuyBHzeLEb-24" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nTvpGyWAQ4IuyBHzeLEb-17" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Input: Haluatko rentoutua rannalla vai kaupungissa?" vertex="1">
+          <mxGeometry height="60" width="120" x="750" y="900" as="geometry" />
+        </mxCell>
+        <mxCell id="nTvpGyWAQ4IuyBHzeLEb-21" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Kaupungissa" vertex="1">
+          <mxGeometry height="60" width="120" x="880" y="970" as="geometry" />
+        </mxCell>
+        <mxCell id="nTvpGyWAQ4IuyBHzeLEb-24" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Rannalla" vertex="1">
+          <mxGeometry height="60" width="120" x="610" y="970" as="geometry" />
+        </mxCell>
+        <mxCell id="nTvpGyWAQ4IuyBHzeLEb-29" edge="1" parent="1" source="nTvpGyWAQ4IuyBHzeLEb-26" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="nTvpGyWAQ4IuyBHzeLEb-28" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nTvpGyWAQ4IuyBHzeLEb-31" edge="1" parent="1" source="nTvpGyWAQ4IuyBHzeLEb-26" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="nTvpGyWAQ4IuyBHzeLEb-30" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nTvpGyWAQ4IuyBHzeLEb-26" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Input: Haluatko päästä laskettelemaan?" vertex="1">
+          <mxGeometry height="60" width="120" x="-40" y="900" as="geometry" />
+        </mxCell>
+        <mxCell id="nTvpGyWAQ4IuyBHzeLEb-28" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Kyllä" vertex="1">
+          <mxGeometry height="60" width="120" x="85" y="970" as="geometry" />
+        </mxCell>
+        <mxCell id="nTvpGyWAQ4IuyBHzeLEb-30" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Ei" vertex="1">
+          <mxGeometry height="60" width="120" x="-170" y="970" as="geometry" />
+        </mxCell>
+        <mxCell id="nTvpGyWAQ4IuyBHzeLEb-35" edge="1" parent="1" source="nTvpGyWAQ4IuyBHzeLEb-32" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="nTvpGyWAQ4IuyBHzeLEb-34" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nTvpGyWAQ4IuyBHzeLEb-37" edge="1" parent="1" source="nTvpGyWAQ4IuyBHzeLEb-32" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="nTvpGyWAQ4IuyBHzeLEb-36" value="">
+          <mxGeometry relative="1" x="-0.1" as="geometry" />
+        </mxCell>
+        <mxCell id="nTvpGyWAQ4IuyBHzeLEb-39" edge="1" parent="1" source="nTvpGyWAQ4IuyBHzeLEb-32" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="nTvpGyWAQ4IuyBHzeLEb-38" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nTvpGyWAQ4IuyBHzeLEb-32" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Input: Budjetti?" vertex="1">
+          <mxGeometry height="60" width="120" x="350" y="900" as="geometry" />
+        </mxCell>
+        <mxCell id="nTvpGyWAQ4IuyBHzeLEb-34" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Edullinen: &amp;lt;1 000 €" vertex="1">
+          <mxGeometry height="60" width="120" x="220" y="970" as="geometry" />
+        </mxCell>
+        <mxCell id="nTvpGyWAQ4IuyBHzeLEb-36" parent="1" style="whiteSpace=wrap;html=1;fontSize=13;fillColor=#EEF4FF;strokeColor=#9DB8F2;fontColor=#1B1F24;rounded=1;arcSize=18;strokeWidth=1;" value="Keskihintainen: 1000-2 000 €" vertex="1">
+          <mxGeometry height="60" width="120" x="350" y="1000" as="geometry" />
+        </mxCell>
+        <mxCell id="nTvpGyWAQ4IuyBHzeLEb-38" parent="1" style="whiteSpace=wrap;html=1;fontSize=13;fillColor=#EEF4FF;strokeColor=#9DB8F2;fontColor=#1B1F24;rounded=1;arcSize=18;strokeWidth=1;" value="Premium: &amp;gt;2 000 €" vertex="1">
+          <mxGeometry height="60" width="120" x="480" y="970" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
