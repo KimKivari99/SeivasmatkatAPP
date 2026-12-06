@@ -22,6 +22,8 @@ while True:
 
     # Ehtorakenne kohteille joiden lämpötila on 25 astetta tai yli
     if lampotila >= 25:
+        os.system('cls')
+        print("Ladataan...")
         time.sleep(2)
         os.system('cls')
         matka_tyyppi = input("Haluatko rentoutua rannalla vai seikkailla kaupungissa? (ranta/kaupunki): ")
@@ -47,18 +49,21 @@ while True:
 
     # Ehtorakenne kohteille joiden lämpötila on 10-15 astetta
     if 10 <= lampotila <= 24 and budjetti == "halpa":
+        time.sleep(2)
         os.system('cls')
         print("Ladataan kohdetta...")
         time.sleep(2)
         os.system('cls')
         print("Suosittelemme kohdetta: Berliini, Saksa. Siellä voit nauttia kaupungin historiallisesta arkkitehtuurista.")
     elif 10 <= lampotila <= 24 and budjetti == "keskihintainen":
+        time.sleep(2)
         os.system('cls')
         print("Ladataan kohdetta...")
         time.sleep(2)
         os.system('cls')
         print("Suosittelemme kohdetta: Lontoo, Iso-Britannia. Voit käydä esimerkiksikatsomassa Big benia ja muita kaupungin nähtävyyksiä.")
     elif 10 <= lampotila <= 24 and budjetti == "kallis":
+        time.sleep(2)
         os.system('cls')
         print("Ladataan kohdetta...")
         time.sleep(2)
@@ -67,6 +72,9 @@ while True:
 
     # Ehtorakenne kohteille joiden lämpötila on alle 10 astetta
     if lampotila < 10:
+        time.sleep(5)
+        os.system('cls')
+        print("Ladataan...")
         time.sleep(2)
         os.system('cls')
         lasketellaanko = input("Haluatko mennä laskettelemaan? (kyllä/ei): ")
@@ -94,6 +102,9 @@ while True:
         time.sleep(2)
         os.system('cls')
         break
+    time.sleep(2)
+    os.system('cls')
+    print("Ladataan...")
     time.sleep(2)
     os.system('cls')
 
