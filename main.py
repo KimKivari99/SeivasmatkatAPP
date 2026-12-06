@@ -9,9 +9,16 @@ while True:
     print("Vastaa seuraaviin kysymyksiin, niin suosittelemme sinulle sopivaa lomamatkaa.\n")
     
     # Kysellään käyttäjän mieltymyksiä lomamatkasta ja tallennetaan ne muuttujiin
-    lampotila = int(input("Mikä on toivomasi lämpötila lomakohteessa? "))
-    budjetti = input("Mikä on toivomasi budjetti lomamatkalle? (Halpa/Keskihintainen/Kallis):")
-    print(" ")
+    try:
+        lampotila = int(input("Mikä on toivomasi lämpötila lomakohteessa? (°C): "))
+        budjetti = input("Mikä on toivomasi budjetti lomamatkalle? (Halpa <500€ / Keskihintainen 500-1000€ / Kallis >1000€): ")
+        print(" ")
+    except ValueError:
+        os.system('cls')
+        print("Virheellinen syöte. Anna lämpötila numerona.")
+        time.sleep(2)
+        os.system('cls')
+        continue
 
     # Määritellään ehtorakenteet lomakohteiden suosituksille käyttäjän syötteen perusteella
 
