@@ -1,4 +1,6 @@
 # sovellus kyselee käyttäjältäa lomamatkaan liittyviä mielytymyksiä. Käyttäjän antamien vaihtoehtojen perusteella sovellus suosittelee sopivia vaihtoehtoja.
+
+# Tuodaan tarvittavat kirjastot time ja os viiveen asettamiseen ja ruudun tyhjentämiseen käyttökokemuksen sujuvuuden hallintaa varten
 import os
 import time
 
@@ -9,6 +11,7 @@ while True:
     print("Vastaa seuraaviin kysymyksiin, niin suosittelemme sinulle sopivaa lomamatkaa.\n")
     
     # Kysellään käyttäjän mieltymyksiä lomamatkasta ja tallennetaan ne muuttujiin
+    # Virheenkorjaus sallii lämpötilan syöttämisen vain numerona, jos käyttäjä syöttää muun kuin kokonaisluvun, ohjelma pyytää syötteen uudelleen
     try:
         lampotila = int(input("Mikä on toivomasi lämpötila lomakohteessa? (°C): "))
         budjetti = input("Mikä on toivomasi budjetti lomamatkalle? (Halpa <500€ / Keskihintainen 500-1000€ / Kallis >1000€): ")
@@ -78,6 +81,8 @@ while True:
         print("Suosittelemme kohdetta: Wien, Itävalta. Siellä voit nauttia kaupungin kulttuurista ja kalliista lomasta.")
 
     # Ehtorakenne kohteille joiden lämpötila on alle 10 astetta
+    # Jos lämpötila on alle 10 astetta, kysytään käyttäjältä haluaako hän mennä laskettelemaan
+    # Jos käyttäjä vastaa kyllä, kohde on laskettelukohde, muussa tapauksessa kohde on Reyjavik
     if lampotila < 10:
         time.sleep(5)
         os.system('cls')
