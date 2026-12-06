@@ -18,11 +18,18 @@ while True:
         print(" ")
     except ValueError:
         os.system('cls')
-        print("Virheellinen syöte. Anna lämpötila numerona.")
+        print("Virheellinen syöte. Anna lämpötila kokonaislukuna.")
         time.sleep(2)
         os.system('cls')
         continue
 
+    # Muutetaan budjetti pieniksi kirjaimiksi vertailua varten
+    if budjetti.lower() not in ["halpa", "keskihintainen", "kallis"]:
+        os.system('cls')
+        print("Virheellinen syöte. Anna budjetti muodossa Halpa, Keskihintainen tai Kallis.")
+        time.sleep(2)
+        os.system('cls')
+        continue
     # Määritellään ehtorakenteet lomakohteiden suosituksille käyttäjän syötteen perusteella
 
     # Jos lämpötila on alle 25 astetta, näytetään varoitus ja vaihtoehtoja muille lomatyypeille
