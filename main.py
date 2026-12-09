@@ -3,6 +3,8 @@
 # Tuodaan tarvittavat kirjastot time ja os viiveen asettamiseen ja ruudun tyhjentämiseen käyttökokemuksen sujuvuuden hallintaa varten
 import os
 import time
+# Tuodaan webbrowser-kirjasto, joka mahdollistaa lisätietojen avaamisen selaimessa
+import webbrowser
 
 # Ohjelman peruslooppi, joka toistaa kyselyt niin kauan kuin käyttäjä haluaa tehdä uusia kyselyjä
 while True:
@@ -42,7 +44,7 @@ while True:
     # Ehtorakenne kohteille joiden lämpötila on 25 astetta tai yli
     if lampotila >= 25:
         os.system('cls')
-        print("Ladataan...")
+        print("Ladataan lisäkysymyksiä...")
         time.sleep(2)
         os.system('cls')
         matka_tyyppi = input("Haluatko rentoutua rannalla vai seikkailla kaupungissa? (ranta/kaupunki): ")
@@ -95,7 +97,7 @@ while True:
     if lampotila < 10:
         time.sleep(5)
         os.system('cls')
-        print("Ladataan...")
+        print("Ladataan lisäkysymyksiä...")
         time.sleep(2)
         os.system('cls')
         lasketellaanko = input("Haluatko mennä laskettelemaan? (kyllä/ei): ")
@@ -105,12 +107,18 @@ while True:
             time.sleep(2)
             os.system('cls')
             print("Suosittelemme kohdetta: Crans-Montana, Sveitsi. Siellä voit nauttia laskettelusta ja talviurheilusta.")
+            lisatietoja = input("Haluatko lisätietoja kohteesta? (kyllä/ei): ")
+            if lisatietoja.lower() == "kyllä":
+                webbrowser.open("https://www.myswitzerland.com/en/destinations/crans-montana/") 
         else:
             os.system('cls')
             print("Ladataan kohdetta...")
             time.sleep(2)
             os.system('cls')
             print("Suosittelemme kohdetta: Reykjavik, Islanti. Voit käydä kokememassa kuumat lähteet ja jäätiköt.")
+            lisatietoja = input("Haluatko lisätietoja kohteesta? (kyllä/ei): ")
+            if lisatietoja.lower() == "kyllä":
+                webbrowser.open("https://reykjaviktips.com/?gad_source=1&gad_campaignid=18729246941&gclid=CjwKCAiAleTYBhA6EiwA9YSDKXQJGtmaKgwWCrziNriZtnPJbKjxrJd0lRnIsPl10Q3O3KSx6QCc6RoCzr4QAvD_BwE")
 
     # Kysytään käyttäjältä, haluaako hän etsiä sopivaa lomamatkaa uudelleen. jos ei, ohjelma lopetetaan. 
     # Jos syöyte on kyllä, ohjelma jatkaa loopin alusta (Vanhat syötteet poistetaan näytöltä)
