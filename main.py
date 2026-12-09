@@ -34,6 +34,8 @@ while True:
 
     # Jos lämpötila on alle 25 astetta, näytetään varoitus ja vaihtoehtoja muille lomatyypeille
     if lampotila < 25:
+        time.sleep(2)
+        os.system('cls')
         print("Huomioithan, että rantakohteet eivät ole saatavilla, mikäli kohteen lämpötila on alle 25 astetta.\n")
         print("Valikoimassamme on saatavilla rantakohteiden lisäksi muita kohteita, kuten kaupunkilomia ja aktiviteettipohjaisia elämyksiä.\n")
 
