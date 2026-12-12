@@ -2,8 +2,8 @@
 
 # Työmäärän jakautuminen
 
-Designer and QA-Lead - JN
-Developer - KK
+- Designer and QA-Lead - JN
+- Developer - KK
 
 Projektin teko alkoi viestien välityksellä suoritetulla ideoinnilla, jota jatkettiin yhteisessä Teams-palaverissa. Jesse rakensi vuokaavion käytyjen keskustelujen pohjalta, jota hyödyntäen Kim ohjelmoi sovelluksen ensimmäisen version. Jesse suoritti koodin tarkistuksen ja teki tarvittavat muokkaukset, jotka käytiin yhdessä läpi Teams-palaverissa. Ohjelmoinnin aikana syntyneet kehitysideat täydennettiin vuokaavioon ja projektin raportti kirjattiin yhteistyössä.
 
@@ -35,7 +35,7 @@ Python on sovelluksen toteuttamiseen käytetty ohjelmointikieli. Sovelluksessa o
 # Asennus
 
 1. Avaa SeivasmatkatAppin Github repositorio
-2. Klikkaa vihreästä Code-painikkeesta, ja klikkaa kohtaa "Download Zip" (Vaihtoehtoisesti voit myös kloonata repositorion) [OHJEISTUS REPOSITORION KLOONAAMISEEN](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository)
+2. Klikkaa vihreästä Code-painikkeesta, ja klikkaa kohtaa "Download Zip", josta saat ladattua sovelluksen. (Vaihtoehtoisesti voit myös kloonata repositorion) [Ohjeitus Github repostitorion kloonaamiseen](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository)
 3. Navigoi kansioon, johon latasit Zip-tiedoston, ja pura se haluamaasi sijaintiin.
 4. Navigoi purettuun kansioon (tai kansioon johon kloonasit repositorion), ja aja tiedosto: SeivasmatkatAPP.bat
 5. Ohjelman käyttöliittymä avautuu konsoliin ja voit alkaa etsiä mieluisia matkakohteita
