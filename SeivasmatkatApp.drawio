@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Sivu-1" id="tjVcJHZV4CIywWQ-aOxZ">
-    <mxGraphModel dx="1784" dy="1238" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1927" dy="1423" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -110,7 +110,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="nTvpGyWAQ4IuyBHzeLEb-32" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Input: Budjetti?" vertex="1">
-          <mxGeometry height="60" width="120" x="350" y="900" as="geometry" />
+          <mxGeometry height="60" width="120" x="350" y="885" as="geometry" />
         </mxCell>
         <mxCell id="nTvpGyWAQ4IuyBHzeLEb-45" edge="1" parent="1" source="nTvpGyWAQ4IuyBHzeLEb-34" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="nTvpGyWAQ4IuyBHzeLEb-44" value="">
           <mxGeometry relative="1" as="geometry" />
@@ -122,7 +122,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="nTvpGyWAQ4IuyBHzeLEb-36" parent="1" style="whiteSpace=wrap;html=1;fontSize=13;fillColor=#EEF4FF;strokeColor=#9DB8F2;fontColor=#1B1F24;rounded=1;arcSize=18;strokeWidth=1;" value="Keskihintainen: 1000-2 000 €" vertex="1">
-          <mxGeometry height="60" width="120" x="350" y="1000" as="geometry" />
+          <mxGeometry height="60" width="120" x="350" y="970" as="geometry" />
         </mxCell>
         <mxCell id="nTvpGyWAQ4IuyBHzeLEb-49" edge="1" parent="1" source="nTvpGyWAQ4IuyBHzeLEb-38" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="nTvpGyWAQ4IuyBHzeLEb-48" value="">
           <mxGeometry relative="1" as="geometry" />

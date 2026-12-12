@@ -18,9 +18,9 @@ Developer - KK
 
 ## Tietoa sovelluksesta
 
-SeiväsmatkatAPP on jatkumoa tietokannan suunnittelu ja toteutus kursilla toteuttamallemme kuvitteellisen (toistaiseksi) matkatoimiston varausjärjestelmän tietokannasta. SeiväsmatkatAPP ei kuitenkaan ole matkatoimiston varausjärjestelmä, vaan alustava asiakkaan ja matkatoimiston välinen rajapinta, jonka kautta matkailija voi löytää tietoa potentiaalisista lomakohteista vapaamuotoisesti mieltymyksiensä mukaan sitoutumatta millään tavoin vielä asiakas- tai maksusuhteeseen.
+SeiväsmatkatAPP on jatkumoa tietokannan suunnittelu ja toteutus kursilla toteuttamallemme kuvitteellisen (toistaiseksi) matkatoimiston varausjärjestelmän tietokannalle. SeiväsmatkatAPP ei kuitenkaan ole matkatoimiston varausjärjestelmä, vaan alustava asiakkaan ja matkatoimiston välinen rajapinta, jonka kautta matkailija voi löytää tietoa potentiaalisista lomakohteista vapaamuotoisesti mieltymyksiensä mukaan sitoutumatta millään tavoin vielä asiakas- tai maksusuhteeseen.
 
-Pähkinänkuoressa sovellus siis kyselee käyttäjältä lomamatkaan liittyviä mielytymyksiä, ja niiden perusteella suosittelee käyttäjälle potentiaalista matkakohdetta. Mikäli käyttäjä haluaa lisätietoa kohteesta, sovellus avaa verkkoselaimen kautta suositellun kohteen travelguide-sivuston. Kohteiden kysely jatkuu niin kauan, kuin käyttäjä haluaa.
+Pähkinänkuoressa sovellus siis kyselee käyttäjältä lomamatkaan liittyviä mieltymyksiä ja niiden perusteella suosittelee käyttäjälle potentiaalista matkakohdetta Seiväsmatkojen tarjonnasta. Mikäli käyttäjä haluaa lisätietoa kohteesta, sovellus avaa verkkoselaimen kautta suositellun kohteen travelguide-sivuston. Kohteiden kysely jatkuu niin kauan, kuin käyttäjä haluaa.
 
 # Kuvakaappaukset
 
@@ -32,7 +32,7 @@ Python on sovelluksen toteuttamiseen käytetty ohjelmointikieli. Sovelluksessa o
 
 # Asennus
 
-1. Avaa SeivasmatkatApin Github repositorio
+1. Avaa SeivasmatkatAppin Github repositorio
 2. Klikkaa vihreästä Code-painikkeesta, ja klikkaa kohtaa "Download Zip" (Vaihtoehtoisesti voit myös kloonata repositorion) [OHJEISTUS REPOSITORION KLOONAAMISEEN](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository)
 3. Navigoi kansioon, johon latasit Zip-tiedoston, ja pura se haluamaasi sijaintiin.
 4. Navigoi purettuun kansioon (tai kansioon johon kloonasit repositorion), ja aja tiedosto: SeivasmatkatAPP.bat
@@ -40,7 +40,9 @@ Python on sovelluksen toteuttamiseen käytetty ohjelmointikieli. Sovelluksessa o
 
 ## Suunnittelu
 
-Coming soon...
+Sovelluksen suunnittelun pohjana toimi aiemman tietokantatehtävän yhteydessä käsitellyt lomamatkan varaamisen kannalta keskeiset tiedot. Näitä tietoja lähdettiin soveltamaan suuntaan, joka helpottaisi käyttäjän varausprosessia. Tämän myötä syntyi ajatus sovelluksesta, joka tarjoaa käyttäjälle lomamatkavaihtoehtoja yksinkertaisiin kysymyksiin vastaamalla.
+
+Sovelluksen toimintaa hahmoteltiin vuokaavion avulla, jossa pyrittiin löytämään loogisesti etenevä kysymysten rakenne ja vastausten perusteella haarautuva ehtorakenne. Vuokaaviota hyödynnettiin ohjelmoinnin ensimmäisen version pohjana. Ohjelmoinnin aikana syntyneitä ideoita täydennettiin toteutukseen ja päivitettiin vuokaavioon.
 
 ## Tila
 
