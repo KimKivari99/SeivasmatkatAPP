@@ -5,6 +5,8 @@
 Designer and QA-Lead - JN
 Developer - KK
 
+Projektin teko alkoi viestien välityksellä suoritetulla ideoinnilla, jota jatkettiin yhteisessä Teams-palaverissa. Jesse rakensi vuokaavion käytyjen keskustelujen pohjalta, jota hyödyntäen Kim ohjelmoi sovelluksen ensimmäisen version. Jesse suoritti koodin tarkistuksen ja teki tarvittavat muokkaukset, jotka käytiin yhdessä läpi Teams-palaverissa. Ohjelmoinnin aikana syntyneet kehitysideat täydennettiin vuokaavioon ja projektin raportti kirjattiin yhteistyössä.
+
 ## Sisällysluettelo
 
 - [Tietoa sovelluksesta](#tietoa-sovelluksesta)
@@ -54,4 +56,5 @@ JN & KK foundation
 
 ## Lisenssi
 
-Coming soon...
+MIT-lisenssi © Kim Kivari ja Jesse Nyman
+https://github.com/KimKivari99/SeivasmatkatAPP
