@@ -15,46 +15,38 @@ while True:
     # Kysellään käyttäjän mieltymyksiä lomamatkasta ja tallennetaan ne muuttujiin
     # Virheenkorjaus sallii lämpötilan syöttämisen vain numerona, jos käyttäjä syöttää muun kuin kokonaisluvun, ohjelma pyytää syötteen uudelleen
     try:
-        lampotila = int(input("Mikä on toivomasi lämpötila lomakohteessa? (°C): "))
-        budjetti = input("Mikä on toivomasi budjetti lomamatkalle? (Halpa <500€ / Keskihintainen 500-1000€ / Kallis >1000€): ")
+        keskilampotila = int(input("Mikä on toivomasi keskilämpötila lomakohteessa? (°C): "))
         print(" ")
     except ValueError:
         os.system('cls')
-        print("Virheellinen syöte. Anna lämpötila kokonaislukuna.")
+        print("Virheellinen syöte. Anna keskilämpötila kokonaislukuna.")
         time.sleep(2)
         os.system('cls')
         continue
 
-    # Muutetaan budjetti pieniksi kirjaimiksi vertailua varten
-    if budjetti.lower() not in ["halpa", "keskihintainen", "kallis"]:
-        os.system('cls')
-        print("Virheellinen syöte. Anna budjetti muodossa Halpa, Keskihintainen tai Kallis.")
-        time.sleep(2)
-        os.system('cls')
-        continue
     # Määritellään ehtorakenteet lomakohteiden suosituksille käyttäjän syötteen perusteella
 
-    # Jos lämpötila on alle 25 astetta, näytetään varoitus ja vaihtoehtoja muille lomatyypeille
-    if lampotila < 25:
+    # Jos keskilämpötila on alle 16 astetta, näytetään varoitus ja vaihtoehtoja muille lomatyypeille
+    if keskilampotila < 16:
         time.sleep(2)
         os.system('cls')
-        print("Huomioithan, että rantakohteet eivät ole saatavilla, mikäli kohteen lämpötila on alle 25 astetta.\n")
+        print("Huomioithan, että rantakohteet eivät ole saatavilla, mikäli kohteen keskilämpötila on alle 16 astetta.\n")
         print("Valikoimassamme on saatavilla rantakohteiden lisäksi muita kohteita, kuten kaupunkilomia ja aktiviteettipohjaisia elämyksiä.\n")
 
-    # Ehtorakenne kohteille joiden lämpötila on 25 astetta tai yli
-    if lampotila >= 25:
+    # Ehtorakenne kohteille joiden keskilämpötila on 16 astetta tai yli
+    if keskilampotila >= 16:
         os.system('cls')
         print("Ladataan lisäkysymyksiä...")
         time.sleep(2)
         os.system('cls')
         matka_tyyppi = input("Haluatko rentoutua rannalla vai seikkailla kaupungissa? (ranta/kaupunki): ")
-        if lampotila >= 25 and budjetti == "halpa" and matka_tyyppi == "ranta":
+        if keskilampotila >= 16 and matka_tyyppi == "ranta":
             os.system('cls')
             print("Ladataan kohdetta...")
             time.sleep(2)
             os.system('cls')
             print("Suosittelemme kohdetta: Agya Napa, Kypros. Siellä voit nauttia auringosta ja rannasta.")
-        elif lampotila >= 25 and budjetti == "keskihintainen" and matka_tyyppi == "kaupunki":
+        elif keskilampotila >= 16 and matka_tyyppi == "kaupunki":
             os.system('cls')
             print("Ladataan kohdetta...")
             time.sleep(2)
@@ -68,34 +60,50 @@ while True:
             print("Valitettavasti emme löytäneet sopivaa lomakohdetta antamiesi kriteerien perusteella.")
 
 
-    # Ehtorakenne kohteille joiden lämpötila on 10-15 astetta
-    if 10 <= lampotila <= 24 and budjetti == "halpa":
+    # Ehtorakenne kohteille joiden keskilämpötila on 10-15 astetta
+    if 10 <= keskilampotila <= 15:
+        time.sleep(10)
+        os.system('cls')
+        print("Ladataan lisäkysymyksiä...")
         time.sleep(2)
         os.system('cls')
-        print("Ladataan kohdetta...")
-        time.sleep(2)
-        os.system('cls')
-        print("Suosittelemme kohdetta: Berliini, Saksa. Siellä voit nauttia kaupungin historiallisesta arkkitehtuurista.")
-    elif 10 <= lampotila <= 24 and budjetti == "keskihintainen":
-        time.sleep(2)
-        os.system('cls')
-        print("Ladataan kohdetta...")
-        time.sleep(2)
-        os.system('cls')
-        print("Suosittelemme kohdetta: Lontoo, Iso-Britannia. Voit käydä esimerkiksikatsomassa Big benia ja muita kaupungin nähtävyyksiä.")
-    elif 10 <= lampotila <= 24 and budjetti == "kallis":
-        time.sleep(2)
-        os.system('cls')
-        print("Ladataan kohdetta...")
-        time.sleep(2)
-        os.system('cls')
-        print("Suosittelemme kohdetta: Wien, Itävalta. Siellä voit nauttia kaupungin kulttuurista ja kalliista lomasta.")
+        budjetti = input("Mikä on toivomasi budjetti lomamatkalle? (Edullinen <1000€ / Keskihintainen 1000-2000€ / Premium >2000€): ")
 
-    # Ehtorakenne kohteille joiden lämpötila on alle 10 astetta
-    # Jos lämpötila on alle 10 astetta, kysytään käyttäjältä haluaako hän mennä laskettelemaan
+    # Muutetaan budjetti pieniksi kirjaimiksi vertailua varten
+        if budjetti.lower() not in ["edullinen", "keskihintainen", "premium"]:
+            os.system('cls')
+            print("Virheellinen syöte. Anna budjetti muodossa Edullinen, Keskihintainen tai Premium.")
+            time.sleep(2)
+            os.system('cls')
+            continue
+
+        if 10 <= keskilampotila <= 15 and budjetti == "edullinen":
+            time.sleep(2)
+            os.system('cls')
+            print("Ladataan kohdetta...")
+            time.sleep(2)
+            os.system('cls')
+            print("Suosittelemme kohdetta: Berliini, Saksa. Siellä voit nauttia kaupungin historiallisesta arkkitehtuurista.")
+        elif 10 <= keskilampotila <= 15 and budjetti == "keskihintainen":
+            time.sleep(2)
+            os.system('cls')
+            print("Ladataan kohdetta...")
+            time.sleep(2)
+            os.system('cls')
+            print("Suosittelemme kohdetta: Lontoo, Iso-Britannia. Voit käydä esimerkiksi katsomassa Big Benia ja muita kaupungin nähtävyyksiä.")
+        elif 10 <= keskilampotila <= 15 and budjetti == "premium":
+            time.sleep(2)
+            os.system('cls')
+            print("Ladataan kohdetta...")
+            time.sleep(2)
+            os.system('cls')
+            print("Suosittelemme kohdetta: Wien, Itävalta. Siellä voit nauttia kaupungin kulttuurista ja laadukkaasta lomasta.")
+
+    # Ehtorakenne kohteille joiden keskilämpötila on alle 10 astetta
+    # Jos keskilämpötila on alle 10 astetta, kysytään käyttäjältä haluaako hän mennä laskettelemaan
     # Jos käyttäjä vastaa kyllä, kohde on laskettelukohde, muussa tapauksessa kohde on Reyjavik
-    if lampotila < 10:
-        time.sleep(5)
+    if keskilampotila < 10:
+        time.sleep(10)
         os.system('cls')
         print("Ladataan lisäkysymyksiä...")
         time.sleep(2)
@@ -126,9 +134,9 @@ while True:
     if jatka.lower() != "kyllä":
         time.sleep(2)
         os.system('cls')
-        print("Kiitos käytöstä! Ohjelma sulkeutuu.")
+        print("Kiitos sovelluksen käytöstä! Toivottavasti löysit mieleisesi lomamatkan. Ohjelma sulkeutuu.")
         print("®Seiväsmatkat JN & KK foundation")
-        time.sleep(2)
+        time.sleep(4)
         os.system('cls')
         break
     time.sleep(2)
