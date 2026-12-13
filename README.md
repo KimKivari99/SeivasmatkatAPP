@@ -53,7 +53,7 @@ Sovelluksen suunnittelun pohjana toimi aiemman tietokantatehtävän yhteydessä 
 
 Sovelluksen toimintaa hahmoteltiin vuokaavion avulla, jossa pyrittiin löytämään loogisesti etenevä kysymysten rakenne ja vastausten perusteella haarautuva ehtorakenne. Vuokaaviota hyödynnettiin ohjelmoinnin ensimmäisen version pohjana. Ohjelmoinnin aikana syntyneitä ideoita täydennettiin toteutukseen ja päivitettiin vuokaavioon.
 
-- Kuvakaappaus vuokaaviosta: ![vuokaavio](screenshots/vuokaavio.png)
+![vuokaavio](screenshots/vuokaavio.png)
 
 ## Tila
 
