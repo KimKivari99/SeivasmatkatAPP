@@ -60,8 +60,32 @@ Sovelluksen toimintaa hahmoteltiin vuokaavion avulla, jossa pyrittiin löytämä
 SeiväsmatkatAPP on saavuttanut toisen betavaiheen.
 
 ## Lähteet ja tekijät
-Open Source Guide 2026. Section 5. Which open source license is appropriate for my project? Viitattu 13.12.2026. https://opensource.guide/legal/#which-open-source-license-is-appropriate-for-my-project
 
+# Python moduulien hyödyntäminen
+
+- [Python time](https://www.geeksforgeeks.org/python/sleep-in-python/)
+- [Python os](https://www.geeksforgeeks.org/python/clear-screen-python/)
+- [Python webbrowser](https://www.geeksforgeeks.org/python/sleep-in-python/)
+
+# Ohjeistukset lisensseihin
+
+- [Lisenssin valinta](https://opensource.guide/legal/#which-open-source-license-is-appropriate-for-my-project)
+- [Lisenssin aktivointi Githubissa](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/adding-a-license-to-a-repository)
+
+# Kohteiden lisätiedot
+
+- [Matkaopas Ayia Napa, Kypros](https://ayianapa.net/blog/)
+- [Matkaopas Rooma, Italia](https://www.rome.net)
+- [Matkaopas Berliini, Saksa](https://www.visitberlin.de/en)
+- [Matkaopas Lontoo, Englanti](https://www.visitlondon.com)
+- [Matkaopas Wien, Itävalta](https://www.wien.info/en)
+- [Matkaopas Crans Montana, Sveitsi](https://www.myswitzerland.com/en/destinations/crans-montana/)
+- [Matkaopas Reykjavik, Islanti](https://reykjaviktips.com/?gad_source=1&gad_campaignid=18729246941&gclid=CjwKCAiAleTYBhA6EiwA9YSDKXQJGtmaKgwWCrziNriZt" \
+   "nPJbKjxrJd0lRnIsPl10Q3O3KSx6QCc6RoCzr4QAvD_BwE)
+
+# Tekoälyn käyttö
+
+- Tekoälyä (Gihub-Copilot) on käytetty sovelluksen commit-viestien generoimiseen.
 
 JN & KK foundation
 
