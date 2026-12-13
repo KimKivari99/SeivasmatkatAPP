@@ -1,4 +1,4 @@
-# sovellus kyselee käyttäjältäa lomamatkaan liittyviä mielytymyksiä. Käyttäjän antamien vaihtoehtojen perusteella sovellus suosittelee sopivia vaihtoehtoja.
+# Sovellus kyselee käyttäjältä lomakohteeseen liittyviä mieltymyksiä. Käyttäjän antamien vastausten perusteella sovellus suosittelee sopivia vaihtoehtoja.
 
 # Tuodaan tarvittavat kirjastot time ja os viiveen asettamiseen ja ruudun tyhjentämiseen käyttökokemuksen sujuvuuden hallintaa varten
 import os

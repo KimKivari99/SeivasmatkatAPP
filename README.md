@@ -58,6 +58,8 @@ Sovelluksen toimintaa hahmoteltiin vuokaavion avulla, jossa pyrittiin löytämä
 SeiväsmatkatAPP on saavuttanut toisen betavaiheen.
 
 ## Lähteet ja tekijät
+Open Source Guide 2026. Section 5. Which open source license is appropriate for my project? Viitattu 13.12.2026. https://opensource.guide/legal/#which-open-source-license-is-appropriate-for-my-project
+
 
 JN & KK foundation
 
