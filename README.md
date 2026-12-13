@@ -37,7 +37,7 @@ Pähkinänkuoressa sovellus siis kyselee käyttäjältä lomamatkaan liittyviä 
 
 # Teknologiat
 
-Python on sovelluksen toteuttamiseen käytetty ohjelmointikieli. Sovelluksessa on käytetty kolmea Pythonin omaa kirjastoa: os, time ja webbrowser. Kirjastoa time ja os viiveen käytetään asettamiseen ja ruudun tyhjentämiseen käyttökokemuksen selkeyttä ja sujuvuutta varten. Kirjastoa webbrowser taas käytetään avaamaan lisätiedot käyttäjälle suositellusta kohteesta selaimessa. Lisäksi sovellus hyödyntää Windows-skriptausta: .bat-tiedosto käynnistää PowerShell-skriptin (.ps1), joka avaa sovelluksen käyttöliittymän konsolissa. Ratkaisuun päädyttiin, jotta sovelluksen käynnistäminen olisi mahdollisimman helppoa.
+Python on sovelluksen toteuttamiseen käytetty ohjelmointikieli. Sovelluksessa on käytetty kolmea Pythonin omaa kirjastoa: os, time ja webbrowser. Kirjastoa time ja os käytetään viiveen asettamiseen ja ruudun tyhjentämiseen käyttökokemuksen selkeyttä ja sujuvuutta varten. Kirjastoa webbrowser taas käytetään avaamaan lisätiedot käyttäjälle suositellusta kohteesta selaimessa. Lisäksi sovellus hyödyntää Windows-skriptausta: .bat-tiedosto käynnistää PowerShell-skriptin (.ps1), joka avaa sovelluksen käyttöliittymän konsolissa. Ratkaisuun päädyttiin, jotta sovelluksen käynnistäminen olisi mahdollisimman helppoa.
 
 # Asennus
 
