@@ -2,7 +2,7 @@
 
 ## Demo-linkki:
 
-Demo video OneDrivessa. Videon katsominen mahdollista organisaation tunnuksilla. [OneDrive](https://laureauas-my.sharepoint.com/personal/jen00062_laurea_fi/_layouts/15/stream.aspx?id=%2Fpersonal%2Fjen00062%5Flaurea%5Ffi%2FDocuments%2FJesse%20ja%20Kim%20pariteht%C3%A4v%C3%A4t%2FOhjelmoinnin%20perusteet%2FSeivasmatkatApp%5Fdemo%2Emp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E5720b296%2D21d0%2D4a68%2D8fe1%2D29f918885117&ct=1797167805555&or=Teams%2DHL&ga=1&LOF=1&share=cQoQRXXjh1z7SrbioeOgeVSwEgUDi6h5ZeoerDHM7Gp6DCqKHQ)
+Demo video OneDrivessa. Videon katsominen mahdollista organisaation tunnuksilla. Huomi: Videota on hieman nopeutettu. [OneDrive](https://laureauas-my.sharepoint.com/personal/jen00062_laurea_fi/_layouts/15/stream.aspx?id=%2Fpersonal%2Fjen00062%5Flaurea%5Ffi%2FDocuments%2FJesse%20ja%20Kim%20pariteht%C3%A4v%C3%A4t%2FOhjelmoinnin%20perusteet%2FSeivasmatkatApp%5Fdemo%2Emp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E5720b296%2D21d0%2D4a68%2D8fe1%2D29f918885117&ct=1797167805555&or=Teams%2DHL&ga=1&LOF=1&share=cQoQRXXjh1z7SrbioeOgeVSwEgUDi6h5ZeoerDHM7Gp6DCqKHQ)
 
 # Työmäärän jakautuminen
 
