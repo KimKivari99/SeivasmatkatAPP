@@ -26,14 +26,14 @@ Pähkinänkuoressa sovellus siis kyselee käyttäjältä lomamatkaan liittyviä 
 
 # Kuvakaappaukset
 
-- Sovelluksen aloitusnäyttö ![sovelluksen aloitusnäyttö](screenshots/aloitusnaytto.png)
-- Sovelluksen kysely budjetista ![sovelluksen kysely budjetista](screenshots/budjetti.png)
-- Sovelluksen suosittelema kohde ![sovelluksen suosittelema kohde](screenshots/kohde_1.png)
-- Sovelluksen kysely laskettelusta ![sovelluksen kysely laskettelusta](screenshots/laskettelú.png)
-- Sovelluksen huomio rantakohteista ![sovelluksen huomio rantakohteista](screenshots/rantakohteet.png)
-- Sovelluksen kysely ranta vai kaupunki ![sovelluksen kysely ranta vai kaupunki](screenshots/rantavaikaupunki.png)
-- Sovelluksen kysely uudesta kohteesta ![sovelluksen kysely uudesta kohteesta](screenshots/uudelleenko.png)
-- Sovelluksen lopetusnäyttö ![sovelluksen lopetusnäyttö](screenshots/lopetusnaytto.png)
+- Sovelluksen aloitusnäyttö: ![sovelluksen aloitusnäyttö](screenshots/aloitusnaytto.png)
+- Kysytään käyttäjältä budjettia: ![sovelluksen kysely budjetista](screenshots/budjetti.png)
+- Sovelluksen suosittelema esimerkkikohde: ![sovelluksen suosittelema kohde](screenshots/kohde_1.png)
+- Kysytään, haluaisiko käyttäjä lasketella kohteessa: ![sovelluksen kysely laskettelusta](screenshots/laskettelu.png)
+- Tuodaan käyttäjälle ilmi tärkeää tietoa rantakohteista: ![sovelluksen huomio rantakohteista](screenshots/rantakohteet.png)
+- Kysytään käyttäjältä, missä loma mieluummin vietetään: ![sovelluksen kysely ranta vai kaupunki](screenshots/rantavaikaupunki.png)
+- Kysytään käyttäjältä, mikäli tämä haluaa etsiä uutta kohdetta: ![sovelluksen kysely uudesta kohteesta](screenshots/uudelleenko.png)
+- Sovelluksen lopetusnäyttö: ![sovelluksen lopetusnäyttö](screenshots/lopetusnaytto.png)
 
 # Teknologiat
 
