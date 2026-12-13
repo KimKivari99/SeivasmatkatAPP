@@ -10,7 +10,7 @@ import webbrowser
 while True:
     
     print("Tervetuloa Seiväsmatkat-sovellukseen!\n")
-    print("Vastaa seuraaviin kysymyksiin, niin suosittelemme sinulle sopivaa lomamatkaa.\n")
+    print("Vastaa seuraaviin kysymyksiin, niin suosittelemme sinulle sopivaa lomakohdetta.\n")
     
     # Kysellään käyttäjän mieltymyksiä lomamatkasta ja tallennetaan ne muuttujiin
     # Virheenkorjaus sallii lämpötilan syöttämisen vain numerona, jos käyttäjä syöttää muun kuin kokonaisluvun, ohjelma pyytää syötteen uudelleen

@@ -14,19 +14,19 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="nTvpGyWAQ4IuyBHzeLEb-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Print: Tervetuloa Seiväsmatkat sovellukseen!&amp;nbsp;" vertex="1">
-          <mxGeometry height="60" width="120" x="350" y="220" as="geometry" />
+          <mxGeometry height="60" width="120" x="350" y="150" as="geometry" />
         </mxCell>
         <mxCell id="nTvpGyWAQ4IuyBHzeLEb-8" edge="1" parent="1" source="nTvpGyWAQ4IuyBHzeLEb-4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="nTvpGyWAQ4IuyBHzeLEb-7" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="nTvpGyWAQ4IuyBHzeLEb-4" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Print: Vastaa seuraaviin kysymyksiin, niin suosittelemme sinulle sopivaa lomakohdetta" vertex="1">
-          <mxGeometry height="120" width="120" x="350" y="380" as="geometry" />
+          <mxGeometry height="120" width="120" x="350" y="270" as="geometry" />
         </mxCell>
         <mxCell id="nTvpGyWAQ4IuyBHzeLEb-12" edge="1" parent="1" source="nTvpGyWAQ4IuyBHzeLEb-7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="nTvpGyWAQ4IuyBHzeLEb-11" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="nTvpGyWAQ4IuyBHzeLEb-7" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Int, Input: Toivomasi keskilämpötila kohteessa?" vertex="1">
-          <mxGeometry height="60" width="120" x="350" y="620" as="geometry" />
+        <mxCell id="nTvpGyWAQ4IuyBHzeLEb-7" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Int, Input: Toivomasi keskilämpötila lomakohteessa?" vertex="1">
+          <mxGeometry height="60" width="120" x="350" y="440" as="geometry" />
         </mxCell>
         <mxCell id="nTvpGyWAQ4IuyBHzeLEb-33" edge="1" parent="1" source="nTvpGyWAQ4IuyBHzeLEb-11" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="nTvpGyWAQ4IuyBHzeLEb-32" value="">
           <mxGeometry relative="1" as="geometry" />
