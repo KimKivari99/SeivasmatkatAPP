@@ -26,14 +26,14 @@ Pähkinänkuoressa sovellus siis kyselee käyttäjältä lomamatkaan liittyviä 
 
 # Kuvakaappaukset
 
-![sovelluksen aloitusnäyttö](screenshot/aloitusnaytto.png)
-![sovelluksen kysely budjetista](screenshot/budjetti.png)
-![sovelluksen suosittelema kohde](screenshot/kohde_1.png)
-![sovelluksen kysely laskettelusta](screenshot/laskettelú.png)
-![sovelluksen huomio rantakohteista](screenshot/rantakohteet.png)
-![sovelluksen kysely ranta vai kaupunki](screenshot/rantavaikaupunki.png)
-![sovelluksen kysely uudesta kohteesta](screenshot/uudelleenko.png)
-![sovelluksen lopetusnäyttö](screenshot/lopetusnaytto.png)
+![sovelluksen aloitusnäyttö](screenshots/aloitusnaytto.png)
+![sovelluksen kysely budjetista](screenshots/budjetti.png)
+![sovelluksen suosittelema kohde](screenshots/kohde_1.png)
+![sovelluksen kysely laskettelusta](screenshots/laskettelú.png)
+![sovelluksen huomio rantakohteista](screenshots/rantakohteet.png)
+![sovelluksen kysely ranta vai kaupunki](screenshots/rantavaikaupunki.png)
+![sovelluksen kysely uudesta kohteesta](screenshots/uudelleenko.png)
+![sovelluksen lopetusnäyttö](screenshots/lopetusnaytto.png)
 
 # Teknologiat
 
