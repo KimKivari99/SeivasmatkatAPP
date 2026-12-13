@@ -26,7 +26,7 @@ Pähkinänkuoressa sovellus siis kyselee käyttäjältä lomamatkaan liittyviä 
 
 # Kuvakaappaukset
 
-![sovelluksen aloitusnäyttö](https://github.com/[KimKivari99]/[SeivasmatkatAPP]/blob/[main]/[screenshots]/aloitusnaytto.png?raw=true)
+![sovelluksen aloitusnäyttö](https://github.com/[KimKivari99]/[SeivasmatkatAPP]/blob/[main]/aloitusnaytto.png?raw=true)
 
 # Teknologiat
 
