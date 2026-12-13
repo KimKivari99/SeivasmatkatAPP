@@ -26,7 +26,14 @@ Pähkinänkuoressa sovellus siis kyselee käyttäjältä lomamatkaan liittyviä 
 
 # Kuvakaappaukset
 
-Coming soon...
+- Kysytään käyttäjältä mieluisaa lämpötilaa kohteessa: ![sovelluksen aloitusnäyttö](screenshots/aloitusnaytto.png)
+- Kysytään käyttäjältä budjettia: ![sovelluksen kysely budjetista](screenshots/budjetti.png)
+- Sovelluksen suosittelema esimerkkikohde: ![sovelluksen suosittelema kohde](screenshots/kohde_1.png)
+- Kysytään, haluaisiko käyttäjä lasketella kohteessa: ![sovelluksen kysely laskettelusta](screenshots/laskettelu.png)
+- Tuodaan käyttäjälle ilmi tärkeää tietoa rantakohteista: ![sovelluksen huomio rantakohteista](screenshots/rantakohteet.png)
+- Kysytään käyttäjältä, missä loma mieluummin vietetään: ![sovelluksen kysely ranta vai kaupunki](screenshots/rantavaikaupunki.png)
+- Kysytään käyttäjältä, mikäli tämä haluaa etsiä uutta kohdetta: ![sovelluksen kysely uudesta kohteesta](screenshots/uudelleenko.png)
+- Sovelluksen lopetusnäyttö: ![sovelluksen lopetusnäyttö](screenshots/lopetusnaytto.png)
 
 # Teknologiat
 
