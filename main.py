@@ -128,15 +128,16 @@ while True:
             if lisatietoja.lower() == "kyllä":
                 webbrowser.open("https://reykjaviktips.com/?gad_source=1&gad_campaignid=18729246941&gclid=CjwKCAiAleTYBhA6EiwA9YSDKXQJGtmaKgwWCrziNriZtnPJbKjxrJd0lRnIsPl10Q3O3KSx6QCc6RoCzr4QAvD_BwE")
 
-    # Kysytään käyttäjältä, haluaako hän etsiä sopivaa lomamatkaa uudelleen. jos ei, ohjelma lopetetaan. 
+    # Kysytään käyttäjältä, haluaako hän etsiä sopivaa lomakohdetta uudelleen. jos ei, ohjelma lopetetaan. 
     # Jos syöyte on kyllä, ohjelma jatkaa loopin alusta (Vanhat syötteet poistetaan näytöltä)
-    jatka = input("\nHaluatko etsiä sopivaa lomamatkaa uudelleen? (kyllä/ei): ")
+    jatka = input("\nHaluatko etsiä sopivaa lomakohdetta uudelleen? (kyllä/ei): ")
     if jatka.lower() != "kyllä":
         time.sleep(2)
         os.system('cls')
-        print("Kiitos sovelluksen käytöstä! Toivottavasti löysit mieleisesi lomamatkan. Ohjelma sulkeutuu.")
+        print("Kiitos sovelluksen käytöstä! Toivottavasti löysit mieleisesi lomakohteen.\nSaat matkan varattua osoitteessa: seivasmatkat.fi\n\nOhjelma sulkeutuu.")
+        print()
         print("®Seiväsmatkat JN & KK foundation")
-        time.sleep(4)
+        time.sleep(8)
         os.system('cls')
         break
     time.sleep(2)
