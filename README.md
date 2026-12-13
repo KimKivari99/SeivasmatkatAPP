@@ -37,7 +37,7 @@ Pähkinänkuoressa sovellus siis kyselee käyttäjältä lomamatkaan liittyviä 
 
 # Teknologiat
 
-Python on sovelluksen toteuttamiseen käytetty ohjelmointikieli. Sovelluksessa on käytetty kolmea Pythonin omaa kirjastoa: os, time ja webbrowser.
+Python on sovelluksen toteuttamiseen käytetty ohjelmointikieli. Sovelluksessa on käytetty kolmea Pythonin omaa kirjastoa: os, time ja webbrowser. Kirjastoa time ja os viiveen käytetään asettamiseen ja ruudun tyhjentämiseen käyttökokemuksen selkeyttä ja sujuvuutta varten. Kirjastoa webbrowser taas käytetään avaamaan lisätiedot käyttäjälle suositellusta kohteesta selaimessa. Lisäksi sovellus hyödyntää Windows-skriptausta: .bat-tiedosto käynnistää PowerShell-skriptin (.ps1), joka avaa sovelluksen käyttöliittymän konsolissa. Ratkaisuun päädyttiin, jotta sovelluksen käynnistäminen olisi mahdollisimman helppoa.
 
 # Asennus
 
@@ -52,6 +52,8 @@ Python on sovelluksen toteuttamiseen käytetty ohjelmointikieli. Sovelluksessa o
 Sovelluksen suunnittelun pohjana toimi aiemman tietokantatehtävän yhteydessä käsitellyt lomamatkan varaamisen kannalta keskeiset tiedot. Näitä tietoja lähdettiin soveltamaan suuntaan, joka helpottaisi käyttäjän varausprosessia. Tämän myötä syntyi ajatus sovelluksesta, joka tarjoaa käyttäjälle lomamatkavaihtoehtoja yksinkertaisiin kysymyksiin vastaamalla.
 
 Sovelluksen toimintaa hahmoteltiin vuokaavion avulla, jossa pyrittiin löytämään loogisesti etenevä kysymysten rakenne ja vastausten perusteella haarautuva ehtorakenne. Vuokaaviota hyödynnettiin ohjelmoinnin ensimmäisen version pohjana. Ohjelmoinnin aikana syntyneitä ideoita täydennettiin toteutukseen ja päivitettiin vuokaavioon.
+
+- Kuvakaappaus vuokaaviosta: ![vuokaavio](screenshots/vuokaavio.png)
 
 ## Tila
 
