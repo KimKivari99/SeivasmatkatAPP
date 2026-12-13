@@ -26,7 +26,7 @@ Pähkinänkuoressa sovellus siis kyselee käyttäjältä lomamatkaan liittyviä 
 
 # Kuvakaappaukset
 
-- Kysytään käyttäjältä mieluisaa lämpötilaa kohteessa: ![sovelluksen aloitusnäyttö](screenshots/aloitusnaytto.png)
+- Kysytään käyttäjältä mieluisaa lämpötilaa kohteessa (aloitusnäyttö): ![sovelluksen aloitusnäyttö](screenshots/aloitusnaytto.png)
 - Kysytään käyttäjältä budjettia: ![sovelluksen kysely budjetista](screenshots/budjetti.png)
 - Sovelluksen suosittelema esimerkkikohde: ![sovelluksen suosittelema kohde](screenshots/kohde_1.png)
 - Kysytään, haluaisiko käyttäjä lasketella kohteessa: ![sovelluksen kysely laskettelusta](screenshots/laskettelu.png)
