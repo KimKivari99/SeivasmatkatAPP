@@ -33,7 +33,7 @@ Pähkinänkuoressa sovellus siis kyselee käyttäjältä lomamatkaan liittyviä 
 - Tuodaan käyttäjälle ilmi tärkeää tietoa rantakohteista: ![sovelluksen huomio rantakohteista](screenshots/rantakohteet.png)
 - Kysytään käyttäjältä, missä loma mieluummin vietetään: ![sovelluksen kysely ranta vai kaupunki](screenshots/rantavaikaupunki.png)
 - Kysytään käyttäjältä, mikäli tämä haluaa etsiä uutta kohdetta: ![sovelluksen kysely uudesta kohteesta](screenshots/uudelleenko.png)
-- Sovelluksen lopetusnäyttö: ![sovelluksen lopetusnaytto](screenshots/lopetusnaytto.png)
+- Sovelluksen lopetusnäyttö: <br /> ![sovelluksen lopetusnaytto](screenshots/lopetusnaytto.png)
 
 # Teknologiat
 
