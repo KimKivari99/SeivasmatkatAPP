@@ -45,13 +45,19 @@ while True:
             print("Ladataan kohdetta...")
             time.sleep(2)
             os.system('cls')
-            print("Suosittelemme kohdetta: Agya Napa, Kypros. Siellä voit nauttia auringosta ja rannasta.")
+            print("Suosittelemme kohdetta: Ayia Napa, Kypros. Siellä voit nauttia auringosta ja rannasta.")
+            lisatietoja = input("Haluatko lisätietoja kohteesta? (kyllä/ei): ")
+            if lisatietoja.lower() == "kyllä":
+                webbrowser.open("https://ayianapa.net/blog/")
         elif keskilampotila >= 16 and matka_tyyppi == "kaupunki":
             os.system('cls')
             print("Ladataan kohdetta...")
             time.sleep(2)
             os.system('cls')
             print("Suosittelemme kohdetta: Rooma, Italia. Siellä voit nauttia kaupungin nähtävyyksistä ja kulttuurista.")
+            lisatietoja = input("Haluatko lisätietoja kohteesta? (kyllä/ei): ")
+            if lisatietoja.lower() == "kyllä":
+                webbrowser.open("https://www.rome.net")
         else:
             os.system('cls')
             print("Ladataan kohdetta...")
@@ -84,6 +90,9 @@ while True:
             time.sleep(2)
             os.system('cls')
             print("Suosittelemme kohdetta: Berliini, Saksa. Siellä voit nauttia kaupungin historiallisesta arkkitehtuurista.")
+            lisatietoja = input("Haluatko lisätietoja kohteesta? (kyllä/ei): ")
+            if lisatietoja.lower() == "kyllä":
+                webbrowser.open("https://www.visitberlin.de/en") 
         elif 10 <= keskilampotila <= 15 and budjetti == "keskihintainen":
             time.sleep(2)
             os.system('cls')
@@ -91,6 +100,9 @@ while True:
             time.sleep(2)
             os.system('cls')
             print("Suosittelemme kohdetta: Lontoo, Iso-Britannia. Voit käydä esimerkiksi katsomassa Big Benia ja muita kaupungin nähtävyyksiä.")
+            lisatietoja = input("Haluatko lisätietoja kohteesta? (kyllä/ei): ")
+            if lisatietoja.lower() == "kyllä":
+                webbrowser.open("https://www.visitlondon.com") 
         elif 10 <= keskilampotila <= 15 and budjetti == "premium":
             time.sleep(2)
             os.system('cls')
@@ -98,6 +110,9 @@ while True:
             time.sleep(2)
             os.system('cls')
             print("Suosittelemme kohdetta: Wien, Itävalta. Siellä voit nauttia kaupungin kulttuurista ja laadukkaasta lomasta.")
+            lisatietoja = input("Haluatko lisätietoja kohteesta? (kyllä/ei): ")
+            if lisatietoja.lower() == "kyllä":
+                webbrowser.open("https://www.wien.info/en") 
 
     # Ehtorakenne kohteille joiden keskilämpötila on alle 10 astetta
     # Jos keskilämpötila on alle 10 astetta, kysytään käyttäjältä haluaako hän mennä laskettelemaan
@@ -126,7 +141,8 @@ while True:
             print("Suosittelemme kohdetta: Reykjavik, Islanti. Voit käydä kokememassa kuumat lähteet ja jäätiköt.")
             lisatietoja = input("Haluatko lisätietoja kohteesta? (kyllä/ei): ")
             if lisatietoja.lower() == "kyllä":
-                webbrowser.open("https://reykjaviktips.com/?gad_source=1&gad_campaignid=18729246941&gclid=CjwKCAiAleTYBhA6EiwA9YSDKXQJGtmaKgwWCrziNriZtnPJbKjxrJd0lRnIsPl10Q3O3KSx6QCc6RoCzr4QAvD_BwE")
+                webbrowser.open("https://reykjaviktips.com/?gad_source=1&gad_campaignid=18729246941&gclid=CjwKCAiAleTYBhA6EiwA9YSDKXQJGtmaKgwWCrziNriZt" \
+                "nPJbKjxrJd0lRnIsPl10Q3O3KSx6QCc6RoCzr4QAvD_BwE")
 
     # Kysytään käyttäjältä, haluaako hän etsiä sopivaa lomamatkaa uudelleen. jos ei, ohjelma lopetetaan. 
     # Jos syöyte on kyllä, ohjelma jatkaa loopin alusta (Vanhat syötteet poistetaan näytöltä)
