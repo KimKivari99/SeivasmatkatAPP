@@ -7,7 +7,7 @@
 
 Projektin teko alkoi viestien välityksellä suoritetulla ideoinnilla, jota jatkettiin yhteisessä Teams-palaverissa. Jesse rakensi vuokaavion käytyjen keskustelujen pohjalta, jota hyödyntäen Kim ohjelmoi sovelluksen ensimmäisen version. Jesse suoritti koodin tarkistuksen ja teki tarvittavat muokkaukset, jotka käytiin yhdessä läpi Teams-palaverissa. Ohjelmoinnin aikana syntyneet kehitysideat täydennettiin vuokaavioon ja projektin raportti kirjattiin yhteistyössä.
 
-## Sisällysluettelo
+# Sisällysluettelo
 
 - [Tietoa sovelluksesta](#tietoa-sovelluksesta)
 - [Kuvakaappaukset](#kuvakaappaukset)
@@ -18,7 +18,7 @@ Projektin teko alkoi viestien välityksellä suoritetulla ideoinnilla, jota jatk
 - [Lähteet ja tekijät](#lähteet-ja-tekijät)
 - [Lisenssi](#lisenssi)
 
-## Tietoa sovelluksesta
+# Tietoa sovelluksesta
 
 SeiväsmatkatAPP on jatkumoa tietokannan suunnittelu ja toteutus kursilla toteuttamallemme kuvitteellisen (toistaiseksi) matkatoimiston varausjärjestelmän tietokannalle. SeiväsmatkatAPP ei kuitenkaan ole matkatoimiston varausjärjestelmä, vaan alustava asiakkaan ja matkatoimiston välinen rajapinta, jonka kautta matkailija voi löytää tietoa potentiaalisista lomakohteista vapaamuotoisesti mieltymyksiensä mukaan sitoutumatta millään tavoin vielä asiakas- tai maksusuhteeseen.
 
@@ -47,7 +47,7 @@ Python on sovelluksen toteuttamiseen käytetty ohjelmointikieli. Sovelluksessa o
 4. Navigoi purettuun kansioon (tai kansioon johon kloonasit repositorion), ja aja tiedosto: SeivasmatkatAPP.bat
 5. Ohjelman käyttöliittymä avautuu konsoliin ja voit alkaa etsiä mieluisia matkakohteita
 
-## Suunnittelu
+# Suunnittelu
 
 Sovelluksen suunnittelun pohjana toimi aiemman tietokantatehtävän yhteydessä käsitellyt lomamatkan varaamisen kannalta keskeiset tiedot. Näitä tietoja lähdettiin soveltamaan suuntaan, joka helpottaisi käyttäjän varausprosessia. Tämän myötä syntyi ajatus sovelluksesta, joka tarjoaa käyttäjälle lomamatkavaihtoehtoja yksinkertaisiin kysymyksiin vastaamalla.
 
@@ -55,24 +55,24 @@ Sovelluksen toimintaa hahmoteltiin vuokaavion avulla, jossa pyrittiin löytämä
 
 ![vuokaavio](screenshots/vuokaavio.png)
 
-## Tila
+# Tila
 
 SeiväsmatkatAPP on saavuttanut toisen betavaiheen.
 
-## Lähteet ja tekijät
+# Lähteet ja tekijät
 
-# Python moduulien hyödyntäminen
+## Python moduulien hyödyntäminen
 
 - [Python time](https://www.geeksforgeeks.org/python/sleep-in-python/)
 - [Python os](https://www.geeksforgeeks.org/python/clear-screen-python/)
 - [Python webbrowser](https://www.geeksforgeeks.org/python/sleep-in-python/)
 
-# Ohjeistukset lisensseihin
+## Ohjeistukset lisensseihin
 
 - [Lisenssin valinta](https://opensource.guide/legal/#which-open-source-license-is-appropriate-for-my-project)
 - [Lisenssin aktivointi Githubissa](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/adding-a-license-to-a-repository)
 
-# Kohteiden lisätiedot
+## Kohteiden lisätiedot
 
 - [Matkaopas Ayia Napa, Kypros](https://ayianapa.net/blog/)
 - [Matkaopas Rooma, Italia](https://www.rome.net)
@@ -80,16 +80,13 @@ SeiväsmatkatAPP on saavuttanut toisen betavaiheen.
 - [Matkaopas Lontoo, Englanti](https://www.visitlondon.com)
 - [Matkaopas Wien, Itävalta](https://www.wien.info/en)
 - [Matkaopas Crans Montana, Sveitsi](https://www.myswitzerland.com/en/destinations/crans-montana/)
-- [Matkaopas Reykjavik, Islanti](https://reykjaviktips.com/?gad_source=1&gad_campaignid=18729246941&gclid=CjwKCAiAleTYBhA6EiwA9YSDKXQJGtmaKgwWCrziNriZt" \
-   "nPJbKjxrJd0lRnIsPl10Q3O3KSx6QCc6RoCzr4QAvD_BwE)
+- [Matkaopas Reykjavik, Islanti](https://reykjaviktips.com/?gad_source=1&gad_campaignid=18729246941&gclid=CjwKCAiAleTYBhA6EiwA9YSDKXQJGtmaKgwWCrziNriZtnPJbKjxrJd0lRnIsPl10Q3O3KSx6QCc6RoCzr4QAvD_BwE)
 
-# Tekoälyn käyttö
+## Tekoälyn käyttö
 
 - Tekoälyä (Gihub-Copilot) on käytetty sovelluksen commit-viestien generoimiseen.
 
-JN & KK foundation
-
-## Lisenssi
+# Lisenssi
 
 MIT-lisenssi © Kim Kivari ja Jesse Nyman
 https://github.com/KimKivari99/SeivasmatkatAPP
