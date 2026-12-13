@@ -84,7 +84,7 @@ SeiväsmatkatAPP on saavuttanut toisen betavaiheen.
 
 ## Tekoälyn käyttö
 
-- Tekoälyä (Gihub-Copilot) on käytetty sovelluksen commit-viestien generoimiseen.
+- Tekoälyä (Github-Copilot) on käytetty sovelluksen commit-viestien generoimiseen.
 
 # Lisenssi
 
